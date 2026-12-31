@@ -4,7 +4,7 @@ A single-page marketing site for a **fictional** Austin solar installer, built a
 sample. The point of the demo is the assistant in the bottom-right corner: a chat widget that works
 with no backend and no API key, and upgrades to a live streaming LLM when one is supplied.
 
-**Live site:** https://vaibhavkumar-wpdev.github.io/curly-umbrella/
+**Live site:** https://vaibhav-kumar-dev.github.io/curly-umbrella/
 
 ---
 
@@ -35,7 +35,7 @@ assets/js/site.js       theme toggle, mobile nav, scroll-spy, email capture
 ## Run it locally
 
 ```bash
-git clone https://github.com/vaibhavkumar-WPDEV/curly-umbrella.git
+git clone https://github.com/vaibhav-kumar-dev/curly-umbrella.git
 cd curly-umbrella
 python3 -m http.server 8000     # any static server works
 # open http://localhost:8000
